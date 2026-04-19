@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.streamlit/
+.DS_Store
+.vscode/
+.idea/
+*.egg-info/
+.coverage
+.mypy_cache/
+.ruff_cache/
